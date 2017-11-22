@@ -1,0 +1,2 @@
+For each section, we create a slider with up to 5 dynamically generated slides.
+The slides are generated from articles tagged with `slider` in which each slider is restricted to the section's categories.
